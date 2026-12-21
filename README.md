@@ -8,7 +8,7 @@ Hello! I am FAISAL IBRAHIM ADAM. This repository holds my work for the course **
 |---|---|---|
 | 1 | Python and Data Analysis Foundations | Submitted|
 | 2 | Exploratory Data Analysis and Statistical Reasoning | Submitted |
-| 3 | Feature Engineering and Statistical Modelling | Not started |
+| 3 | Feature Engineering and Statistical Modelling | Submitted |
 | 4 | Supervised ML: Predicting Systolic Blood Pressure | Not started |
 | 5 | Supervised ML: Classifying Ten-Year CHD | Not started |
 
